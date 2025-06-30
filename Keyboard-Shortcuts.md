@@ -6,6 +6,8 @@ Shortcut | Meaning
 Space | add token after focused node
 Shift Space | insert token before focused node
 Tab | nest focused node
+Shift Tab | try to undo nesting
+Comand Option 4 | fold to end
 Up | move to parent expression
 Left | move to previous brother node accordingly
 Right | move to next brother node accordingly
